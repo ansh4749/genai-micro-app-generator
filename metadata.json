@@ -1,0 +1,4 @@
+{
+  "name": "GenAI Micro-App Generator",
+  "description": "An autonomous agent system that generates and renders task-specific micro-apps on demand using Gemini models."
+}
